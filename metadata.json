@@ -1,0 +1,5 @@
+{
+  "name": "Industrial Marble Roll",
+  "description": "A 3D physics-based puzzle game where you tilt the platform to guide a marble through industrial obstacles to the goal.",
+  "requestFramePermissions": []
+}
